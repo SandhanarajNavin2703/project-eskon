@@ -1,0 +1,65 @@
+.ctaSection {
+  background: linear-gradient(to right, #312e81, #581c87);
+  padding: 4rem 1.5rem;
+
+  @media (min-width: 640px) {
+    padding: 6rem 2rem;
+  }
+
+  .container {
+    margin: 0 auto;
+    max-width: 80rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: #ffffff;
+
+    @media (min-width: 640px) {
+      font-size: 2.25rem;
+    }
+  }
+
+  .description {
+    margin: 1.5rem auto 0;
+    max-width: 36rem;
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: #cbd5e1;
+  }
+
+  .btnWrapper {
+    margin-top: 2.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+
+    .button {
+      border-radius: 9999px;
+      background-color: #ffffff;
+      padding: 1rem 2rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #0f172a;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      transition: all 0.2s ease-in-out;
+      text-decoration: none;
+
+      &:hover {
+        background-color: #f1f5f9;
+        transform: scale(1.05);
+      }
+
+      &:focus-visible {
+        outline: 2px solid #ffffff;
+        outline-offset: 2px;
+        box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.5);
+      }
+    }
+  }
+}

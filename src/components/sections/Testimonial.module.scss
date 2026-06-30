@@ -1,0 +1,78 @@
+.testimonialSection {
+  background-color: #0f172a;
+  padding: 6rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  @media (min-width: 640px) {
+    padding: 8rem 2rem;
+  }
+
+  .container {
+    margin: 0 auto;
+    max-width: 56rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .card {
+    position: relative;
+    border-radius: 1rem;
+    background-color: #020617;
+    padding: 2rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border: 1px solid #1e293b;
+
+    @media (min-width: 640px) {
+      padding: 3rem;
+    }
+
+    .quote {
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 2.25rem;
+      color: #f1f5f9;
+
+      @media (min-width: 640px) {
+        font-size: 1.5rem;
+        line-height: 2.5rem;
+      }
+
+      .text {
+        font-style: italic;
+
+        &::before {
+          content: "“";
+        }
+
+        &::after {
+          content: "”";
+        }
+      }
+    }
+
+    .caption {
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border-top: 1px solid #1e293b;
+      padding-top: 1.5rem;
+
+      .authorInfo {
+        font-size: 1rem;
+
+        .author {
+          font-weight: 600;
+          color: #ffffff;
+        }
+
+        .role {
+          color: #94a3b8;
+          margin-top: 0.25rem;
+        }
+      }
+    }
+  }
+}

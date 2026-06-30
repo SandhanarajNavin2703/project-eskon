@@ -1,0 +1,20 @@
+[
+  {
+    "version": "1.2.0",
+    "timestamp": "2026-06-30T17:36:04.275Z",
+    "changelog": "Added new section [sec-testimonial-xgggd5] of type 'testimonial'",
+    "snapshotUrl": "/releases/home/1.2.0.json"
+  },
+  {
+    "version": "1.1.0",
+    "timestamp": "2026-06-30T17:13:05.359Z",
+    "changelog": "Sections reordered",
+    "snapshotUrl": "/releases/home/1.1.0.json"
+  },
+  {
+    "version": "1.0.0",
+    "timestamp": "2026-06-30T17:08:43.522Z",
+    "changelog": "Initial release",
+    "snapshotUrl": "/releases/home/1.0.0.json"
+  }
+]
